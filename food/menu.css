@@ -1,0 +1,172 @@
+Body and font
+body {
+  margin: 0;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  background-color: #ffffff43, 243, 243;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: transparent; /* Transparent navbar */
+}
+
+/* Logo */
+.logo img {
+  height: 100px; /* Adjust size */
+  width: auto;
+  cursor: pointer; /* shows clickable */
+}
+
+/* Navigation links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 100px; /* Gap between items */
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #c70000;
+  font-size: 23px;
+  position: relative;
+  transition: 0.3s;
+}
+
+/* Neon underline effect */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background:#c70000; 
+  /* box-shadow: 0 0 5px red, 0 0 10px red, 0 0 20px red; */
+  transition: 0.4s ease;
+}
+
+/* Hover effect */
+.nav-links a:hover::after {
+  width: 100%;
+}
+/* Make Add to Cart link with icon inline and aligned */
+.nav-links li.cart a {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* gap between text and icon */
+}
+
+.nav-links li.cart img {
+  height: 35px; /* adjust icon size */
+  width: 35px;
+}/* 🔥 MENU BANNER */
+.menu-banner {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(to right, #c70000, #ff3c3c);
+  color: white;
+}
+
+.menu-banner h1 {
+  margin: 0;
+}
+
+/* 🔥 FILTER BUTTONS */
+.filter-bar {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.filter-btn {
+  padding: 10px 20px;
+  margin: 5px;
+  border: 2px solid #c70000;
+  background: white;
+  color: #c70000;
+  cursor: pointer;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: #c70000;
+  color: white;
+  box-shadow: 0 0 10px rgba(199, 0, 0, 0.5);
+}
+
+/* 🔥 MENU SECTION */
+.menu-items {
+  padding: 30px 20px;
+}
+
+/* 🔥 PRICE */
+.card p {
+  color: #c70000;
+  font-weight: bold;
+}
+
+/* 🔥 ADD TO CART BUTTON */
+.add-to-cart-btn {
+  margin-top: 10px;
+  padding: 8px 18px;
+  border: none;
+  background: #c70000;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-to-cart-btn:hover {
+  background: #ff2e2e;
+  box-shadow: 0 0 10px rgba(199, 0, 0, 0.6);
+}
+
+/* 🔥 QUANTITY CONTROLS (- 1 +) */
+.quantity-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.quantity-controls button {
+  background: #c70000;
+  border: none;
+  color: white;
+  font-size: 18px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.quantity-controls button:hover {
+  background: #ff2e2e;
+  box-shadow: 0 0 8px red;
+}
+
+.quantity-controls span {
+  font-size: 18px;
+  font-weight: bold;
+  color: #c70000;
+}
+
+/* 🔥 SMALL RESPONSIVE FIX */
+@media (max-width: 600px) {
+  .nav-links {
+    gap: 20px;
+    font-size: 18px;
+  }
+
+  .card {
+    width: 90%;
+  }
+}

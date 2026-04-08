@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Cart</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      padding: 20px;
+    }
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: transparent; /* Transparent navbar */
+}
+
+/* Logo */
+.logo img {
+  height: 100px; /* Adjust size */
+  width: auto;
+  cursor: pointer; /* shows clickable */
+}
+
+/* Navigation links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 100px; /* Gap between items */
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #c70000;
+  font-size: 23px;
+  position: relative;
+  transition: 0.3s;
+}
+
+/* Neon underline effect */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background:#c70000; 
+  /* box-shadow: 0 0 5px red, 0 0 10px red, 0 0 20px red; */
+  transition: 0.4s ease;
+}
+
+/* Hover effect */
+.nav-links a:hover::after {
+  width: 100%;
+}
+/* Make Add to Cart link with icon inline and aligned */
+.nav-links li.cart a {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* gap between text and icon */
+}
+
+.nav-links li.cart img {
+  height: 35px; /* adjust icon size */
+  width: 35px;
+}
+
+/* .nav-links a:hover {
+  text-shadow: 0 0 5px red, 0 0 10px red, 0 0 20px red;
+} */
+
+    .cart-item {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      border-bottom: 1px solid #ccc;
+      padding: 10px 0;
+    }
+
+    .cart-item img {
+      width: 60px;
+      height: 60px;
+      object-fit: cover;
+    }
+
+    .cart-item h4 {
+      margin: 0;
+    }
+
+    .total {
+      margin-top: 20px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .empty {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+
+<body>
+ <nav class="navbar">
+    <div class="logo">
+      <a href="#">
+        <img src="./Red_and_Orange_Bold_Fast_Food_Restaurant_Animated_Logo-removebg-preview.png" alt="Logo">
+      </a>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="./food.html">Home</a></li>
+      <li><a href="./menu.html">Menu</a></li>
+<li class="cart">
+  <a href="./cart.html">
+    Add to Cart
+    <img src="icons8-cart.gif" alt="cart">
+    <span id="cart-count">0</span>
+  </a>
+</li>    </ul>
+  </nav>
+  <h2>🛒 Your Cart</h2>
+
+  <!-- Items yahan show honge -->
+  <div id="cartItems"></div>
+
+  <!-- Total price -->
+  <div class="total" id="cartTotal">Total: $0</div>
+
+  <script src="cart.js"></script>
+
+</body>
+</html>
+<script>let cart = JSON.parse(localStorage.getItem("cart")) || [];
+let cartContainer = document.getElementById("cartItems");
+let totalBox = document.getElementById("cartTotal");
+
+function renderCart() {
+  cartContainer.innerHTML = "";
+
+  if (cart.length === 0) {
+    cartContainer.innerHTML = "<p class='empty'>Cart is empty 😢</p>";
+    totalBox.innerText = "Total: $0";
+    return;
+  }
+
+  let total = 0;
+
+  cart.forEach(item => {
+    total += item.price * item.quantity;
+
+    cartContainer.innerHTML += `
+      <div class="cart-item">
+        <img src="${item.img}">
+        <div>
+          <h4>${item.name}</h4>
+          <p>$${item.price} x ${item.quantity}</p>
+        </div>
+      </div>
+    `;
+  });
+
+  totalBox.innerText = "Total: $" + total.toFixed(2);
+}
+
+renderCart();</script>

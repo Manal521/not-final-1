@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+   <nav class="navbar">
+    <div class="logo">
+      <a href="#">
+        <img src="./Red_and_Orange_Bold_Fast_Food_Restaurant_Animated_Logo-removebg-preview.png" alt="Logo">
+      </a>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="./food.html">Home</a></li>
+      <li><a href="./menu.html">Menu</a></li>
+<li class="cart">
+  <a href="./cart.html">
+    Add to Cart
+    <img src="icons8-cart.gif" alt="cart">
+    <span id="cart-count">0</span>
+  </a>
+</li>    </ul>
+  </nav>
+  <section class="menu-items">
+
+<!-- 🍔 BURGERS -->
+<div class="cards" data-type="burger">
+  <div class="card">
+    <img src="./burger-beef.jpg">
+    <h3>Beef Burger</h3>
+    <p>$6.99</p>
+    <div class="cart-controls">
+      <button class="add-to-cart-btn" data-name="Beef Burger" data-price="6.99" data-img="./burger-beef.jpg">Add to Cart</button>
+      <div class="quantity-controls" style="display:none;">
+        <button class="decrease">-</button>
+        <span class="quantity">1</span>
+        <button class="increase">+</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="./burger-zinger.jpg">
+    <h3>Zinger Burger</h3>
+    <p>$7.49</p>
+    <div class="cart-controls">
+      <button class="add-to-cart-btn" data-name="Zinger Burger" data-price="7.49" data-img="./burger-zinger.jpg">Add to Cart</button>
+      <div class="quantity-controls" style="display:none;">
+        <button class="decrease">-</button>
+        <span class="quantity">1</span>
+        <button class="increase">+</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="./burger-smash.jpg">
+    <h3>Smash Burger</h3>
+    <p>$8.49</p>
+    <div class="cart-controls">
+      <button class="add-to-cart-btn" data-name="Smash Burger" data-price="8.49" data-img="./burger-smash.jpg">Add to Cart</button>
+      <div class="quantity-controls" style="display:none;">
+        <button class="decrease">-</button>
+        <span class="quantity">1</span>
+        <button class="increase">+</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="./burger-cheese.jpg">
+    <h3>Cheese Burger</h3>
+    <p>$7.99</p>
+    <div class="cart-controls">
+      <button class="add-to-cart-btn" data-name="Cheese Burger" data-price="7.99" data-img="./burger-cheese.jpg">Add to Cart</button>
+      <div class="quantity-controls" style="display:none;">
+        <button class="decrease">-</button>
+        <span class="quantity">1</span>
+        <button class="increase">+</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 🍕 PIZZA -->
+<div class="cards" data-type="pizza" style="display:none;">
+  <div class="card">
+    <img src="./pizza-margherita.jpg">
+    <h3>Margherita</h3>
+    <p>$8.99</p>
+    <div class="cart-controls">
+      <button class="add-to-cart-btn" data-name="Margherita Pizza" data-price="8.99" data-img="./pizza-margherita.jpg">Add to Cart</button>
+      <div class="quantity-controls" style="display:none;">
+        <button class="decrease">-</button>
+        <span class="quantity">1</span>
+        <button class="increase">+</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="./pizza-pepperoni.jpg">
+    <h3>Pepperoni</h3>
+    <p>$9.49</p>
+    <div class="cart-controls">
+      <button class="add-to-cart-btn" data-name="Pepperoni Pizza" data-price="9.49" data-img="./pizza-pepperoni.jpg">Add to Cart</button>
+      <div class="quantity-controls" style="display:none;">
+        <button class="decrease">-</button>
+        <span class="quantity">1</span>
+        <button class="increase">+</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="./pizza-veggie.jpg">
+    <h3>Veggie Pizza</h3>
+    <p>$8.49</p>
+    <div class="cart-controls">
+      <button class="add-to-cart-btn" data-name="Veggie Pizza" data-price="8.49" data-img="./pizza-veggie.jpg">Add to Cart</button>
+      <div class="quantity-controls" style="display:none;">
+        <button class="decrease">-</button>
+        <span class="quantity">1</span>
+        <button class="increase">+</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="./pizza-barbecue.jpg">
+    <h3>BBQ Chicken</h3>
+    <p>$9.99</p>
+    <div class="cart-controls">
+      <button class="add-to-cart-btn" data-name="BBQ Chicken Pizza" data-price="9.99" data-img="./pizza-barbecue.jpg">Add to Cart</button>
+      <div class="quantity-controls" style="display:none;">
+        <button class="decrease">-</button>
+        <span class="quantity">1</span>
+        <button class="increase">+</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 🌯 WRAPS -->
+<div class="cards" data-type="wrap" style="display:none;">
+  <div class="card">
+    <img src="./wrap-chicken.jpg">
+    <h3>Chicken Wrap</h3>
+    <p>$5.99</p>
+    <div class="cart-controls">
+      <button class="add-to-cart-btn" data-name="Chicken Wrap" data-price="5.99" data-img="./wrap-chicken.jpg">Add to Cart</button>
+      <div class="quantity-controls" style="display:none;">
+        <button class="decrease">-</button>
+        <span class="quantity">1</span>
+        <button class="increase">+</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="./wrap-veggie.jpg">
+    <h3>Veggie Wrap</h3>
+    <p>$4.99</p>
+    <div class="cart-controls">
+      <button class="add-to-cart-btn" data-name="Veggie Wrap" data-price="4.99" data-img="./wrap-veggie.jpg">Add to Cart</button>
+      <div class="quantity-controls" style="display:none;">
+        <button class="decrease">-</button>
+        <span class="quantity">1</span>
+        <button class="increase">+</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="./wrap-beef.jpg">
+    <h3>Beef Wrap</h3>
+    <p>$6.49</p>
+    <div class="cart-controls">
+      <button class="add-to-cart-btn" data-name="Beef Wrap" data-price="6.49" data-img="./wrap-beef.jpg">Add to Cart</button>
+      <div class="quantity-controls" style="display:none;">
+        <button class="decrease">-</button>
+        <span class="quantity">1</span>
+        <button class="increase">+</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="./wrap-zinger.jpg">
+    <h3>Zinger Wrap</h3>
+    <p>$6.99</p>
+    <div class="cart-controls">
+      <button class="add-to-cart-btn" data-name="Zinger Wrap" data-price="6.99" data-img="./wrap-zinger.jpg">Add to Cart</button>
+      <div class="quantity-controls" style="display:none;">
+        <button class="decrease">-</button>
+        <span class="quantity">1</span>
+        <button class="increase">+</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 🍗 WINGS -->
+<div class="cards" data-type="wings" style="display:none;">
+  <div class="card">
+    <img src="./wings-spicy.jpg">
+    <h3>Spicy Wings</h3>
+    <p>$5.99</p>
+    <div class="cart-controls">
+      <button class="add-to-cart-btn" data-name="Spicy Wings" data-price="5.99" data-img="./wings-spicy.jpg">Add to Cart</button>
+      <div class="quantity-controls" style="display:none;">
+        <button class="decrease">-</button>
+        <span class="quantity">1</span>
+        <button class="increase">+</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="./wings-bbq.jpg">
+    <h3>BBQ Wings</h3>
+    <p>$6.49</p>
+    <div class="cart-controls">
+      <button class="add-to-cart-btn" data-name="BBQ Wings" data-price="6.49" data-img="./wings-bbq.jpg">Add to Cart</button>
+      <div class="quantity-controls" style="display:none;">
+        <button class="decrease">-</button>
+        <span class="quantity">1</span>
+        <button class="increase">+</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="./wings-garlic.jpg">
+    <h3>Garlic Wings</h3>
+    <p>$6.99</p>
+    <div class="cart-controls">
+      <button class="add-to-cart-btn" data-name="Garlic Wings" data-price="6.99" data-img="./wings-garlic.jpg">Add to Cart</button>
+      <div class="quantity-controls" style="display:none;">
+        <button class="decrease">-</button>
+        <span class="quantity">1</span>
+        <button class="increase">+</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="./wings-honey.jpg">
+    <h3>Honey Wings</h3>
+    <p>$6.99</p>
+    <div class="cart-controls">
+      <button class="add-to-cart-btn" data-name="Honey Wings" data-price="6.99" data-img="./wings-honey.jpg">Add to Cart</button>
+      <div class="quantity-controls" style="display:none;">
+        <button class="decrease">-</button>
+        <span class="quantity">1</span>
+        <button class="increase">+</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 🥤 BEVERAGES -->
+<div class="cards" data-type="water" style="display:none;">
+  <div class="card">
+    <img src="./drink-cola.jpg">
+    <h3>Coca Cola</h3>
+    <p>$1.99</p>
+    <div class="cart-controls">
+      <button class="add-to-cart-btn" data-name="Coca Cola" data-price="1.99" data-img="./drink-cola.jpg">Add to Cart</button>
+      <div class="quantity-controls" style="display:none;">
+        <button class="decrease">-</button>
+        <span class="quantity">1</span>
+        <button class="increase">+</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="./drink-juice.jpg">
+    <h3>Fresh Juice</h3>
+    <p>$2.49</p>
+    <div class="cart-controls">
+      <button class="add-to-cart-btn" data-name="Fresh Juice" data-price="2.49" data-img="./drink-juice.jpg">Add to Cart</button>
+      <div class="quantity-controls" style="display:none;">
+        <button class="decrease">-</button>
+        <span class="quantity">1</span>
+        <button class="increase">+</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+</section>
+
+</body>
+</html>
+<script src="./car2.js"></script>

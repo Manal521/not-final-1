@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cravely Restaurant</title>
+  <link rel="stylesheet" href="style2.css">
+  <style>
+    button.order-btn {
+      padding:10px 20px;
+      background:#c70000;
+      color:#fff;
+      border:none;
+      border-radius:5px;
+      cursor:pointer;
+      transition:all 0.3s ease;
+    }
+    button.order-btn:hover {
+      background:#fff;
+      color:#c70000;
+      transform:scale(1.1);
+    }
+    .section-line {
+      height:2px;
+      width:100%;
+      background: linear-gradient(to right, #c70000, #fff, #c70000);
+      margin:30px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar">
+    <div class="logo">
+      <a href="#">
+        <img src="./Red_and_Orange_Bold_Fast_Food_Restaurant_Animated_Logo-removebg-preview.png" alt="Logo">
+      </a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="./food.html">Home</a></li>
+      <li><a href="./menu.html">Menu</a></li>
+      <li class="cart">
+        <a href="./cart.html">
+          Add to Cart
+          <img src="icons8-cart.gif" alt="cart">
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- ================= FEATURED MENU / OUR SPECIALS ================= -->
+  <section class="featured" style="background:#111; color:#000000; padding:50px 20px;">
+    <div class="section-line"></div>
+    <h2 class="section-title">Our Specials</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="./download.jfif" alt="Wrap">
+        <h3>Delicious Wrap</h3>
+        <p>Only $5.99</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="card">
+        <img src="./food food italian copy cheese space background tomato pepper black meal fast pizza___ (1).jfif" alt="Pizza">
+        <h3>Cheesy Pizza</h3>
+        <p>Only $8.99</p>
+        <button>Add to Cart</button>
+      </div>
+      <div class="card">
+        <img src="./Big Mac Wraps with Special Sauce.jfif" alt="Burger">
+        <h3>Juicy Burger</h3>
+        <p>Only $6.99</p>
+        <button>Add to Cart</button>
+      </div>
+    </div>
+    <div class="section-line"></div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about" style="background:#fff; color:#111; padding:50px 20px; text-align:center;">
+    <div class="section-line"></div>
+    <h2>Fresh, Fast & Tasty!</h2>
+    <p>We serve the best fast food in town using fresh ingredients and love in every bite.</p>
+    <div class="section-line"></div>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section class="services" style="background:#111; color:#fff; padding:50px 20px; text-align:center;">
+    <div class="section-line"></div>
+    <h2>Why Choose Us?</h2>
+    <div class="service-cards" style="display:flex; justify-content:center; gap:30px; flex-wrap:wrap; margin-top:30px;">
+      <div class="service-card">
+        <img src="https://img.icons8.com/?size=100&id=6M1qqDqQTtRd&format=png&color=FFFFFF" alt="Delivery Icon">
+        <h3>Fast Delivery</h3>
+      </div>
+      <div class="service-card">
+        <img src="https://img.icons8.com/?size=100&id=PIQrqZ6SK4m6&format=png&color=FFFFFF" alt="Chef Icon">
+        <h3>Fresh Ingredients</h3>
+      </div>
+      <div class="service-card">
+        <img src="https://img.icons8.com/?size=100&id=6M1qqDqQTtRd&format=png&color=FFFFFF" alt="Clock Icon">
+        <h3>24/7 Service</h3>
+      </div>
+    </div>
+    <div class="section-line"></div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="cta" style="background:#fff; color:#111; padding:50px 20px; text-align:center;">
+    <div class="section-line"></div>
+    <h2>Ready to Taste Heaven?</h2>
+    <a href="./menu.html">
+      <button class="order-btn">Order Now</button>
+    </a>
+    <div class="section-line"></div>
+  </section>
+
+ <!-- ================= FOOTER ================= -->
+<footer style="background:#111; color:#fff; padding:50px 20px 20px 20px; font-family:Arial, sans-serif; box-shadow: inset 0 10px 30px rgba(255,255,255,0.05);">
+
+  <!-- Top Horizontal Line -->
+  <div style="height:2px; width:100%; background: linear-gradient(to right, #c70000, #fff, #c70000); margin-bottom:30px;"></div>
+
+  <div class="footer-container" style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:30px; max-width:1200px; margin:0 auto;">
+
+    <!-- About -->
+    <div class="footer-column" style="flex:1; min-width:220px;">
+      <h3 style="color:#c70000; margin-bottom:15px; font-size:20px; text-shadow:0 0 5px red;">Cravely</h3>
+      <p>
+        <img src="https://img.icons8.com/?size=100&id=qxIfzLMYJwk8&format=png&color=FFFFFF" alt="">
+        Fresh, Tasty & Fast Food Delivered to Your Door
+      </p>
+    </div>
+
+    <!-- Links -->
+    <div class="footer-column" style="flex:1; min-width:220px;">
+      <h3 style="color:#c70000; margin-bottom:15px; font-size:20px; text-shadow:0 0 5px red;">Quick Links</h3>
+      <ul style="list-style:none; padding:0;">
+        <li style="margin-bottom:10px;"><a href="./food.html" style="text-decoration:none; color:#fff; transition:0.3s;">Home</a></li>
+        <li style="margin-bottom:10px;"><a href="./menu.html" style="text-decoration:none; color:#fff; transition:0.3s;">Menu</a></li>
+        <li style="margin-bottom:10px;"><a href="./cart.html" style="text-decoration:none; color:#fff; transition:0.3s;">Add to Cart</a></li>
+        <li style="margin-bottom:10px;"><a href="about.html" style="text-decoration:none; color:#fff; transition:0.3s;">About</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-column" style="flex:1; min-width:220px;">
+      <h3 style="color:#c70000; margin-bottom:15px; font-size:20px; text-shadow:0 0 5px red;">Contact Us</h3>
+      <p><img src="https://img.icons8.com/?size=100&id=7880&format=png&color=FFFFFF" alt=""> 123 FastFood Street, Food City</p>
+      <p><img src="https://img.icons8.com/?size=100&id=9730&format=png&color=FFFFFF" alt=""> +123 456 7890</p>
+      <p><img src="https://img.icons8.com/?size=100&id=Y2GfpkgYNp42&format=png&color=FFFFFF" alt=""> info@fastfoodheaven.com</p>
+
+      <!-- Social Icons -->
+      <div class="socials">
+        <a href="#"><img src="https://img.icons8.com/?size=100&id=6Fsj3rv2DCmG&format=png&color=000000" alt=""></a>
+        <a href="#"><img src="https://img.icons8.com/?size=100&id=118497&format=png&color=000000" alt=""></a>
+        <a href="#"><img src="https://img.icons8.com/?size=100&id=BrU2BBoRXiWq&format=png&color=000000" alt=""></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom Horizontal Line -->
+  <div style="height:2px; width:100%; background: linear-gradient(to right, #c70000, #fff, #c70000); margin:20px 0;"></div>
+
+  <!-- Footer Bottom Text -->
+  <div class="footer-bottom" style="text-align:center; font-size:14px;">
+    <p>© 2026 Cravely. All rights reserved.</p>
+  </div>
+
+</footer>
+
+
+  <!-- External JS -->
+  <script src="slider.js"></script>
+
+</body>
+</body>
+</html>
